@@ -1,0 +1,11 @@
+# also needs the packages in requirements.txt
+torch==2.15.0
+torchvision==0.29.2
+pillow==12.3.0
+requests==2.34.2
+tqdm==4.70.1
+streamlit==1.67.0
+# then install this one separately, without its own dependencies,
+# because its pinned numpy/torch versions clash with the ones above:
+#   pip install --no-deps facenet-pytorch==2.6.0
+# tested with Python 3.12

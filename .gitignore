@@ -1,0 +1,8 @@
+dataset/
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+*.joblib
+*.npz
+test_photos/
