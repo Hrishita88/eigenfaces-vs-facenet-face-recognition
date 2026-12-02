@@ -2,6 +2,8 @@
 
 By Hrishita Babaria
 
+![tests](https://github.com/Hrishita88/eigenfaces-vs-facenet-face-recognition/actions/workflows/tests.yml/badge.svg)
+
 A face recognition project in two parts. First, an eigenfaces model that I built from scratch (PCA, LDA and an MLP) to identify 9 people (Bollywood actors). Second, a pretrained FaceNet that also recognises people it was never trained on and says "unknown" for strangers. It comes with a Streamlit web app, a live webcam mode with buttons, automated tests and a full report.
 
 Full write-up with all the numbers and examples: [REPORT.md](REPORT.md) (also as [REPORT.pdf](REPORT.pdf))
